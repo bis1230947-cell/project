@@ -1,0 +1,144 @@
+body {
+  font-family: 'Cairo', Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+header {
+  background: #34495e;
+  color: #fff;
+  padding: 1em 0.5em;
+  text-align: center;
+}
+
+nav {
+  margin: 1em 0;
+}
+nav a {
+  color: #e1e1e1;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #ffe066;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: .8em 0;
+  position: relative;
+}
+
+.hero {
+  background: #ffe066;
+  color: #333;
+  padding: 2em 1em;
+  text-align: center;
+}
+
+.hero h2 {
+  margin-top: 0;
+  font-size: 2.2em;
+}
+
+.btn {
+  background: #27ae60;
+  color: #fff;
+  padding: 0.7em 2em;
+  border: none;
+  border-radius: 20px;
+  margin-top: 1em;
+  text-decoration: none;
+  font-size: 1.1em;
+}
+.btn:hover {
+  background: #219150;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 3em;
+  margin: 2em 0;
+}
+.features div {
+  background: #fff;
+  padding: 1em;
+  border-radius: 12px;
+  box-shadow: 0 0 8px #ccc;
+  text-align: center;
+  width: 150px;
+}
+.features img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.products {
+  display: flex;
+  gap: 2em;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 2em 0;
+}
+.product {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 0 8px #bbb;
+  padding: 1.3em;
+  width: 220px;
+  text-align: center;
+}
+.product img {
+  width: 140px;
+  border-radius: 8px;
+}
+.product h3 {
+  margin: 0.5em 0 0.3em 0;
+}
+.product button {
+  background: #219150;
+  color: #fff;
+  border: none;
+  padding: 0.6em 1em;
+  margin-top: 0.7em;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-items {
+  background: #fff;
+  padding: 2em;
+  margin: 2em auto;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 18px;
+  box-shadow: 0 0 12px #bbb;
+  text-align: right;
+}
+.cart-items h2 {
+  margin-top: 0;
+}
+.cart-items ul {
+  list-style: none;
+  padding: 0;
+}
+.cart-items li {
+  padding: 0.6em 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-items button {
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4em 1em;
+  margin-top: 1.2em;
+  cursor: pointer;
+}
